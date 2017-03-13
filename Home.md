@@ -1,8 +1,12 @@
 Uživatelská dokumentace
 =======================
-Tato dokumentace popisuje pouze uživatelskou část programu pro generování jednorázových hesel. Vývojářská dokumentace se nachází [Github Pages](https://petrm97.github.com/totp).
 
-- [Stažení](dl)
-- [Instalace](install)
-- [Použití](usage)
+- [Stažení](stažení)
+- [Použití](použití)
 - [Alternativy](other) 
+
+Vývojářská dokumentace
+======================
+
+- [JavaDoc](https://petrm97.github.com/totp)
+- [Kompilace](kompilace)

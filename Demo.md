@@ -1,16 +1,20 @@
 [<Zpět](home)
 
-Demonstrační aplikace využívá [PHP](https://php.net/), php-curl pro komunikaci s REST serverem. Dodatečně je pak využívána knihovna [clipboard.js](https://clipboardjs.com/) a [Google Chart API](https://developers.google.com/chart/infographics/docs/qr_codes) pro vykreslení QR kódů pro [Google Authenticator](https://github.com/google/google-authenticator).
+Demonstrační aplikace využívá [PHP](https://php.net/), php-curl pro komunikaci s REST serverem. Dodatečně je pak využívána knihovna [clipboard.js](https://clipboardjs.com/) a [Google Chart API](https://developers.google.com/chart/infographics/docs/qr_codes) pro vykreslení QR kódů pro [Google Authenticator](https://github.com/google/google-authenticator). Také doporučuji použít [Apache](https://www.apache.org/) místo integrovaného PHP serveru.
 
 ## Instalace
 Před instalací demo serveru je potřeba mít v lokálním adresáři kopii celého repozitáře (podle [této stránky](kompilace#stažení)). Také je potřeba mít spuštěný [REST server](server) kvůli funkčnosti ukázkové aplikace.
 
-Pro spuštění serveru je potřeba mít nainstalován [PHP](https://php.net/) a php_curl. Instalaci si můžete vyzkoušet na stránce [Termbox](https://termbox.io/), kde lze na 3 hodiny využít zdarma virtuální linuxový terminál.
+Pro spuštění serveru je potřeba mít nainstalován [PHP](https://php.net/) a php_curl. Instalaci si můžete vyzkoušet na stránce [Termbox](https://termbox.io/), kde lze na 3 hodiny využít zdarma virtuální linuxový terminál s jedním veřejným HTTP portem. 
 
 V Ubuntu lze vše nainstalovat zadáním 
 ```
-sudo apt-get install php php-curl
+sudo apt-get install php php-curl apache2
 ```
 Tím se nainstaluje nejnovější PHP a php-curl.
-Občas je potřeba v konfiguračním souboru `php.ini` (řádek 878) nastavit, aby PHP používalo php_curl knihovnu.
+Ve Windows je potřeba v konfiguračním souboru `php.ini` (řádek 878) nastavit, aby PHP používalo `php_curl.dll` knihovnu.
+
+Poté případně upravte `/etc/apache2/ports.conf` a `/etc/apache2/sites-available/000-default.conf` a restartujte Apache pomocí příkazu `apache2ctl restart`. Pokud používáte Termbox, jako port zadejte číslo portu uvedené v proměnné $PORT (pravděpodobně 2000) v obou konfiguračních souborech.
+
+Poté stačí v prohlížeči otevřít danou adresu (u Termbox uvedená dole), kde by se měl zobrazit přihlašovací dialog.
 

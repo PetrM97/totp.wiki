@@ -1,7 +1,7 @@
 [<Zpět](home)
 
 Pro spuštění serveru je potřeba otevřít soubor `TOTP_Server.jar` v příkazové řádce. 
-Pokud jste v kořenové složce repoitáře, stačí zadat 
+Pokud jste v kořenové složce repozitáře, stačí zadat 
 ```
 java -jar build/jar/TOTP_Server.jar
 ```

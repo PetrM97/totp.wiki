@@ -9,7 +9,7 @@ Pro spuštění serveru je potřeba mít nainstalován [PHP](https://php.net/) a
 
 V Ubuntu lze vše nainstalovat zadáním 
 ```
-sudo apt-get install php5 php5-curl apache2 libapache2-mod-php5
+sudo apt-get install php php-curl apache2 libapache2-mod-php5
 ```
 Tím se nainstaluje nejnovější PHP a php-curl.
 Ve Windows je potřeba v konfiguračním souboru `php.ini` (řádek 878) nastavit, aby PHP používalo `php_curl.dll` knihovnu.

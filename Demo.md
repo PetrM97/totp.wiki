@@ -11,8 +11,8 @@ V Ubuntu lze vše nainstalovat zadáním
 ```
 sudo apt-get install php php-curl apache2 libapache2-mod-php
 ```
-Tím se nainstaluje nejnovější PHP a php-curl.
-Ve Windows je potřeba v konfiguračním souboru `php.ini` (řádek 878) nastavit, aby PHP používalo `php_curl.dll` knihovnu.
+Tím se nainstaluje nejnovější PHP, php-curl i Apache.
+Ve Windows je potřeba konfigurační soubor `php.ini` (řádek 878) nastavit tak, aby PHP používalo `php_curl.dll` knihovnu.
 
 Poté případně upravte `/etc/apache2/ports.conf` a `/etc/apache2/sites-available/000-default.conf` a restartujte Apache pomocí příkazu `apache2ctl restart`. Pokud používáte Termbox, jako port zadejte číslo portu uvedené v proměnné $PORT (pravděpodobně 2000) v obou konfiguračních souborech.
 

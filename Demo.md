@@ -16,5 +16,7 @@ Ve Windows je potřeba v konfiguračním souboru `php.ini` (řádek 878) nastavi
 
 Poté případně upravte `/etc/apache2/ports.conf` a `/etc/apache2/sites-available/000-default.conf` a restartujte Apache pomocí příkazu `apache2ctl restart`. Pokud používáte Termbox, jako port zadejte číslo portu uvedené v proměnné $PORT (pravděpodobně 2000) v obou konfiguračních souborech.
 
+Ujistěte se také, že ve složce `demo` lze číst, vytvářet i spouštět soubory a případně upravte pomocí `chmod`.
+
 Poté stačí v prohlížeči otevřít danou adresu (u Termbox uvedená dole), kde by se měl zobrazit přihlašovací dialog.
 

@@ -1,6 +1,10 @@
 [<Zpět](home)
 
-Pro spuštění serveru je potřeba otevřít soubor `TOTP_Server.jar` v příkazové řádce.
+Pro spuštění serveru je potřeba otevřít soubor `TOTP_Server.jar` v příkazové řádce. 
+Pokud jste v kořenové složce repoitáře, stačí zadat 
+```
+java -jar build/jar/TOTP_Server.jar
+```
 Server se automaticky spouští na adrese [localhost:8080](http://localhost:8080) a využívá [REST rozhraní](https://en.wikipedia.org/wiki/Representational_state_transfer) pro správu záznamů.
 
 ## Struktura

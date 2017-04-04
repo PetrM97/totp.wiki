@@ -2,9 +2,10 @@ Uživatelská dokumentace
 =======================
 
 - [Stažení](stažení)
-- [Použití](použití)
-- [Kompilace](kompilace)
+- [Klient](klient)
 - [Server](server)
+- [Demo](demo)
+- [Kompilace](kompilace)
 - [Alternativy](other) 
 
 Vývojářská dokumentace

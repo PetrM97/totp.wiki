@@ -1,5 +1,6 @@
-Uživatelská dokumentace
-=======================
+# Obsah
+
+## Uživatelská dokumentace
 
 - [Stažení](stažení)
 - [Klient](klient)
@@ -8,7 +9,6 @@ Uživatelská dokumentace
 - [Kompilace](kompilace)
 - [Alternativy](other) 
 
-Vývojářská dokumentace
-======================
+## Vývojářská dokumentace
 
 - [JavaDoc](https://petrm97.github.com/totp)

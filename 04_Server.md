@@ -1,4 +1,4 @@
-[<Zpět](home)
+# Server
 
 Pro spuštění serveru je potřeba otevřít soubor `TOTP_Server.jar` v příkazové řádce. 
 Pokud jste v kořenové složce repozitáře, stačí zadat 

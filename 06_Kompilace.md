@@ -1,4 +1,4 @@
-[<Zpět](home)
+# Kompilace
 
 Pro kompilaci je potřeba mít nainstalován [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) a [Apache Ant](https://ant.apache.org/). 
 Pro stahování balíků se automaticky spustí [Apache Ivy](https://ivy.apache.org/), který je případně stažen pomocí Antu. 

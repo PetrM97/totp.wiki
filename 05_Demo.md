@@ -1,3 +1,5 @@
+# Demo
+
 Demonstrační aplikace využívá [PHP](https://php.net/), php-curl pro komunikaci s REST serverem. Dodatečně je pak využívána knihovna [clipboard.js](https://clipboardjs.com/) a [Google Chart API](https://developers.google.com/chart/infographics/docs/qr_codes) pro vykreslení QR kódů pro [Google Authenticator](https://github.com/google/google-authenticator). Také doporučuji použít [Apache](https://www.apache.org/) místo integrovaného PHP serveru.
 
 ## Instalace

@@ -1,7 +1,7 @@
 # Kompilace
 
 Pro kompilaci je potřeba mít nainstalován [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) a [Apache Ant](https://ant.apache.org/). 
-Pro stahování balíků se automaticky spustí [Apache Ivy](https://ivy.apache.org/), který je případně stažen pomocí Antu. 
+Při stahování balíků se automaticky spustí [Apache Ivy](https://ivy.apache.org/), který je případně stažen pomocí Antu. 
 
 V Ubuntu pro instalaci všech potřebných programů zadejte:
 ```
@@ -9,7 +9,7 @@ sudo apt-get install default-jdk ant
 ```
 Tím si stáhnete všechny potřebné programy.
 
-## Stažení
+***
 
 Nejdříve naklonujte repozitář do svého lokálního adresáře pomocí 
 ```
@@ -22,7 +22,6 @@ Pro stažení submodulu použijte
 git submodule update --init
 ```
 
-## Kompilace
 Pro vytvoření obou JAR souborů zadejte
 ```
 ant jar

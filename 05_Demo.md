@@ -1,11 +1,11 @@
 # Demo
 
-Demonstrační aplikace využívá [PHP](https://php.net/), php-curl pro komunikaci s REST serverem. Dodatečně je pak využívána knihovna [clipboard.js](https://clipboardjs.com/) a [Google Chart API](https://developers.google.com/chart/infographics/docs/qr_codes) pro vykreslení QR kódů pro [Google Authenticator](https://github.com/google/google-authenticator). Také doporučuji použít [Apache](https://www.apache.org/) místo integrovaného PHP serveru.
+Demonstrační aplikace využívá [PHP](https://php.net/) a php-curl modulu pro komunikaci s REST serverem. Dodatečně je pak využívána knihovna [clipboard.js](https://clipboardjs.com/) a [Google Chart API](https://developers.google.com/chart/infographics/docs/qr_codes) pro vykreslení QR kódů pro [Google Authenticator](https://github.com/google/google-authenticator). Také doporučuji použít [Apache](https://www.apache.org/) místo integrovaného PHP serveru.
 
 ## Instalace
 Před instalací demo serveru je potřeba mít v lokálním adresáři kopii celého repozitáře (podle [této stránky](kompilace#stažení)). Také je potřeba mít spuštěný [REST server](server) kvůli funkčnosti ukázkové aplikace.
 
-Pro spuštění serveru je potřeba mít nainstalován [PHP](https://php.net/) a php_curl. Instalaci si můžete vyzkoušet na stránce [Termbox](https://termbox.io/), kde lze na 3 hodiny využít zdarma virtuální linuxový terminál s jedním veřejným HTTP portem. 
+Pro spuštění serveru je potřeba mít nainstalován [PHP](https://php.net/) a php-curl. Instalaci si můžete vyzkoušet na stránce [Termbox](https://termbox.io/), kde lze na 3 hodiny využít zdarma virtuální linuxový terminál s jedním veřejným HTTP portem. 
 
 V Ubuntu lze vše nainstalovat zadáním 
 ```

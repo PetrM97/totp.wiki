@@ -11,7 +11,6 @@ Server se automaticky spouští na adrese [localhost:8080](http://localhost:8080
 - /users
   - GET = vypíše počet uživatelů (záznamů)
   - POST = přidá nového uživatele, data v POSTU je uživatelské jméno a server vrací sdílené heslo pro uživatele
-  - PUT = ?
   - DELETE = vymaže všechny záznamy
 - /users/[username]
   - GET = vypíše informace o uživateli

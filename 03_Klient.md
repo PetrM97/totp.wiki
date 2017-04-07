@@ -7,7 +7,7 @@
 ### Přidání nového záznamu
 
 * Klikněte na tlačítko `+` v dolní části okna programu
-* V dialogu vyplňte název a zkopírujte sdílené heslo. Záznam uložte stisknutím klávesy `Enter` nebo zavřením dialogu.
+* V dialogu vyplňte název a vložte sdílené heslo. Záznam uložte stisknutím klávesy `Enter` nebo zavřením dialogu.
 * V programu by se nyní měl objevit nově vytvořený záznam
 
 ### Vygenerování jednorázového hesla

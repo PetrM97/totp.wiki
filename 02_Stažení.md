@@ -4,5 +4,3 @@ Aplikaci lze stáhnout na hlavní stránce v záložce :octocat:[Releases](https
 
 Aplikaci není potřeba nijak instalovat, stačí ji pouze spustit jako běžný program.
 
-Po spuštění programu pokračujte [zde](klient).
-

@@ -1,6 +1,6 @@
 # Klient
 
-![Snímek programu](https://petrm97.github.com/totp/img/screen.png)
+![Snímek programu](https://petrm97.github.io/totp/img/screen.png)
 
 *Vzhled programu se může lišit v závislosti na použitém operačním systému.*
 
